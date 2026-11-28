@@ -1,0 +1,58 @@
+{
+ "news_number": 30,
+ "sources": "Sources: CBS News \u00b7 AP \u00b7 Bloomberg \u00b7 Al Jazeera",
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 6.0,
+   "big": "14",
+   "chip": "Washington \u00b7 25 Nov",
+   "text": "US plans new tariffs on *14* *economies,* including *India.* *3* things to know.",
+   "preview": [
+    0.3,
+    1.8,
+    5.8
+   ]
+  },
+  {
+   "kind": "image",
+   "dur": 7.0,
+   "img": "port.webp",
+   "pos": "58% 50%",
+   "chip": "1 of 3 \u00b7 What happened",
+   "text": "The US says factories in these countries *make* *too* *much.* It wants *new* *tariffs* on their goods."
+  },
+  {
+   "kind": "big",
+   "dur": 7.0,
+   "big": "20%",
+   "chip": "2 of 3 \u00b7 Who pays what",
+   "text": "*China* faces *20%.* The EU and Japan face *15%.* *India* could face up to *25%.*",
+   "preview": [
+    0.35,
+    6.8
+   ]
+  },
+  {
+   "kind": "image",
+   "dur": 7.0,
+   "img": "ship.webp",
+   "pos": "50% 50%",
+   "chip": "3 of 3 \u00b7 What's next",
+   "text": "*China* and the *EU* reject the US claims. It is not final. It could start as early as *January.*"
+  },
+  {
+   "kind": "image",
+   "dur": 6.0,
+   "img": "cart.webp",
+   "pos": "50% 40%",
+   "chip": "Why it matters",
+   "text": "Tariffs can *raise* *prices* for shoppers. Exporters in *14* *economies* may pay more."
+  },
+  {
+   "kind": "end",
+   "dur": 4.5,
+   "text": "*Send* this to someone who sells to the US."
+  }
+ ]
+}
