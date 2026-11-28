@@ -12,7 +12,15 @@ HERE = pathlib.Path(__file__).parent
 SPECDIR = pathlib.Path(sys.argv[1]).resolve().parent
 FPS = 30
 W_STEP = 0.16   # seconds between words
-LOGO = "data:image/jpeg;base64," + base64.b64encode(pathlib.Path('/root/impacting_you/assets/logo.jpg').read_bytes()).decode()
+def _find_logo():
+    for c in [HERE.parent / "post" / "assets" / "logo.jpg", pathlib.Path.home() / "impacting_you" / "assets" / "logo.jpg"]:
+        if c.exists():
+            return c
+    b64 = pathlib.Path.home() / "impacting_you" / "assets" / "logo.b64.txt"
+    if b64.exists():
+        c = HERE / "logo.jpg"; c.write_bytes(base64.b64decode(b64.read_text())); return c
+    sys.exit("logo not found: put it at tools/post/assets/logo.jpg")
+LOGO = "data:image/jpeg;base64," + base64.b64encode(_find_logo().read_bytes()).decode()
 TOTAL = sum(s["dur"] for s in SPEC["scenes"])
 
 def img_uri(name):
