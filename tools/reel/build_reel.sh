@@ -20,7 +20,9 @@ N=$(python3 -c "import json,sys;print(len(json.load(open(sys.argv[1]))['scenes']
   ffmpeg -loglevel error -y -i silent.mp4 -i audio_n.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart tmp_final.mp4
   mv tmp_final.mp4 "impacting_you_${NNN}_reel.mp4"
   ffmpeg -loglevel error -y -ss 4 -i "impacting_you_${NNN}_reel.mp4" -frames:v 1 -q:v 2 "impacting_you_${NNN}_reel_cover.jpg"
-  for t in 1.5 8 15 22 29 34; do ffmpeg -loglevel error -y -ss $t -i "impacting_you_${NNN}_reel.mp4" -frames:v 1 -vf scale=360:640 "chk_$t.png"; done
+  rm -f chk_*.png
+  for t in $(python3 -c "import json;e=json.load(open('events.json'));s=e['scenes']+[e['total']];print(' '.join(f'{b-0.3:.2f}' for b in s[1:]))"); do
+    ffmpeg -loglevel error -y -ss $t -i "impacting_you_${NNN}_reel.mp4" -frames:v 1 -vf scale=360:640 "chk_$t.png"; done
   python3 - <<'PY'
 from PIL import Image; import glob
 fs=sorted(glob.glob('chk_*.png'),key=lambda f:float(f[4:-4])); m=Image.new('RGB',(360*len(fs),640))
