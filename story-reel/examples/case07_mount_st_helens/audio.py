@@ -89,7 +89,7 @@ typing(ST[1] + 0.1, 24, 24); rumble(ST[1], ST[2], 0.06)
 typing(ST[2] + 0.1, 16, 22)
 rustle(ST[3] + 0.05, 0.25); typing(ST[3] + S(3, 1)[1] + 0.5, 40, 26)
 typing(ST[4] + 0.1, 26, 22); te = wv(4, "earthquake"); (rumble(te, ST[5] + 2.0, 0.1), stamp(te, 0.3)) if te else None
-ts_ = ST[5] + S(5, 0)[1]; boom(ts_, 0.25, 3.0); rumble(ts_, ST[6], 0.06)
+ts_ = ST[5] + S(5, 0)[1]; boom(ts_, 0.12, 3.0); rumble(ts_, ST[6], 0.03)
 typing(ST[6] + 0.1, 26, 24); tv = wv(6, "vancouver"); (static(tv - 0.3, 0.4, 0.08), static(tv + 1.6, 0.8, 0.1)) if tv else None
 tl = wv(6, "last"); stamp(tl, 0.35) if tl else None
 rumble(ST[7], ST[8], 0.06); boom(ST[7] + 0.2, 0.15, 3.0)
