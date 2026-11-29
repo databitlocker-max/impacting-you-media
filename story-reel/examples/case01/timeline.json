@@ -116,8 +116,8 @@
    ]
   },
   "1": {
-   "dur": 8.9,
-   "nf": 267,
+   "dur": 9.4,
+   "nf": 282,
    "start": 6.7,
    "sents": [
     [
@@ -131,14 +131,14 @@
      6.83
     ],
     [
-     "Within an hour,",
-     7.17,
-     8.05
+     "Within hours...",
+     7.12,
+     8.64
     ],
     [
-     "she is gone.",
-     8.19,
-     8.73
+     "she's gone.",
+     8.78,
+     9.21
     ]
    ],
    "words": [
@@ -221,34 +221,24 @@
     null,
     [
      "Within",
-     7.17,
-     7.43
+     7.12,
+     7.47
     ],
     [
-     "an",
-     7.43,
-     7.71
-    ],
-    [
-     "hour,",
-     7.71,
-     8.05
+     "hours...",
+     7.95,
+     8.64
     ],
     null,
     [
-     "she",
-     8.19,
-     8.37
-    ],
-    [
-     "is",
-     8.37,
-     8.51
+     "she's",
+     8.78,
+     8.91
     ],
     [
      "gone.",
-     8.51,
-     8.73
+     9.06,
+     9.21
     ],
     null
    ]
@@ -256,7 +246,7 @@
   "2": {
    "dur": 5.966666666666667,
    "nf": 179,
-   "start": 15.6,
+   "start": 16.1,
    "sents": [
     [
      "Same day, a few miles away, a young postal worker collapses at home.",
@@ -382,7 +372,7 @@
   "3": {
    "dur": 7.233333333333333,
    "nf": 217,
-   "start": 21.566666666666666,
+   "start": 22.066666666666666,
    "sents": [
     [
      "That night, his brother and sister-in-law come over to grieve.",
@@ -519,7 +509,7 @@
   "4": {
    "dur": 1.2666666666666666,
    "nf": 38,
-   "start": 28.8,
+   "start": 29.3,
    "sents": [
     [
      "Neither of them survives.",
@@ -554,7 +544,7 @@
   "5": {
    "dur": 8.6,
    "nf": 258,
-   "start": 30.066666666666666,
+   "start": 30.566666666666666,
    "sents": [
     [
      "People are dying across the suburbs, and nobody knows why.",
@@ -686,7 +676,7 @@
   "6": {
    "dur": 6.2,
    "nf": 186,
-   "start": 38.666666666666664,
+   "start": 39.166666666666664,
    "sents": [
     [
      "Someone had taken bottles off the store shelf, filled the capsules with cyanide,",
@@ -797,7 +787,7 @@
   "7": {
    "dur": 8.133333333333333,
    "nf": 244,
-   "start": 44.86666666666667,
+   "start": 45.36666666666667,
    "sents": [
     [
      "31 million bottles get pulled across America.",
@@ -919,7 +909,7 @@
   "8": {
    "dur": 5.833333333333333,
    "nf": 175,
-   "start": 53.0,
+   "start": 53.5,
    "sents": [
     [
      "The man who wrote it went to prison for extortion,",
@@ -1030,7 +1020,7 @@
   "10": {
    "dur": 5.766666666666667,
    "nf": 173,
-   "start": 58.833333333333336,
+   "start": 59.333333333333336,
    "sents": [
     [
      "And honestly, that's the part that gets me.",
@@ -1126,7 +1116,7 @@
   "9": {
    "dur": 9.4,
    "nf": 282,
-   "start": 64.6,
+   "start": 65.1,
    "sents": [
     [
      "It's why every pill bottle you buy today has a safety seal.",
