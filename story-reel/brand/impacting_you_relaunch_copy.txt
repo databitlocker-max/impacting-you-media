@@ -1,0 +1,56 @@
+IMPACTING YOU — RELAUNCH KIT
+===========================
+
+FACEBOOK PAGE
+-------------
+Page name:   Impacting You   (keep as is; no rename needed)
+Category:    Digital creator   (replace "Media/News company" if that's what it says now)
+
+Intro / bio (max 101 characters):
+True stories that still impact your life. Crimes, scams, mysteries & disasters. A new case daily 🔎
+
+Details / About:
+Every day, one true story told the way it happened — the crimes, scams, disasters and mysteries that changed the world you live in today. Researched from real sources, narrated by a real person. Some are solved. Some never will be.
+New case every day.
+
+Cover photo:   facebook_cover_1640x624.jpg
+Profile photo: keep your current Impacting You logo
+
+PINNED POST (post it once, then "Pin to top")
+---------------------------------------------
+Impacting You is changing. 🔎
+
+No more daily news. From today, this page tells ONE true story a day — the crimes, scams, disasters and mysteries that still affect your life right now.
+
+Why does every pill bottle have a safety seal? Why is the D.B. Cooper case still open? Why did a whole lake disappear in 1980?
+
+Every story is researched from real sources and told in under 90 seconds.
+
+Case #1 is up: The Tylenol Murders. 7 dead. No one ever charged.
+Follow so you don't miss Case #2. 👇
+
+YOUTUBE CHANNEL
+---------------
+Name:        Impacting You
+Handle:      try @ImpactingYou → if taken: @ImpactingYouStories or @ImpactingYouCases
+Banner:      youtube_banner_2560x1440.jpg
+Profile pic: same logo as Facebook
+
+Description:
+True stories that still impact your life.
+
+One case every day: unsolved crimes, famous scams, disasters, survival stories and the strange history behind everyday things. Every story is researched from real sources and narrated by a real person — told in under 90 seconds.
+
+New case every day. Subscribe and tell us in the comments: who do YOU think did it?
+
+Channel keywords:
+true crime, unsolved mysteries, cold case, true stories, history, scams, disasters, mystery, crime stories, documentary shorts
+
+TO DO BEFORE THE FIRST POST
+---------------------------
+1. Facebook: update intro, category, about and cover; archive or delete the old news posts.
+2. Create the YouTube channel with the name, banner, description and keywords above.
+3. Buffer: disconnect "Lumerious" YouTube, connect "Impacting You" YouTube (free plan = 3 channels).
+4. Post Case #1 (impacting_you_case01_tylenol.mp4) with case01_tylenol_cover.jpg as the cover.
+   On YouTube, upload tylenol_murders_en.srt under Subtitles.
+5. Post the pinned intro post on Facebook.
