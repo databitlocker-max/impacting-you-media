@@ -1,0 +1,23 @@
+# (scene, tts_text, caption_text, pause_after)
+L = [
+ (0,"The day before Thanksgiving, nineteen seventy-one.","The day before Thanksgiving, 1971.",0.35),
+ (0,"A man in a dark suit pays cash for a one-way ticket... Portland to Seattle.","A man in a dark suit pays cash for a one-way ticket... Portland to Seattle.",0.4),
+ (1,"He orders a bourbon and soda. Then he hands the flight attendant a note.","He orders a bourbon and soda. Then he hands the flight attendant a note.",0.3),
+ (1,"She doesn't even read it. So he leans in...","She doesn't even read it. So he leans in...",0.3),
+ (1,"Miss, you'd better look at that note. I have a bomb.","\"Miss, you'd better look at that note. I have a bomb.\"",0.45),
+ (2,"He opens his briefcase. Wires. Red sticks. A battery.","He opens his briefcase. Wires. Red sticks. A battery.",0.4),
+ (3,"His demands? Two hundred thousand dollars in twenty-dollar bills... and four parachutes.","His demands? $200,000 in $20 bills... and four parachutes.",0.4),
+ (4,"In Seattle, he gets everything. He lets all the passengers go...","In Seattle, he gets everything. He lets all the passengers go...",0.25),
+ (4,"and tells the pilots to fly to Mexico.","and tells the pilots to fly to Mexico.",0.4),
+ (5,"Somewhere over the forests of Washington, at night, in a storm...","Somewhere over the forests of Washington, at night, in a storm...",0.3),
+ (5,"he opens the back stairs of the plane... and jumps.","he opens the back stairs of the plane... and jumps.",0.5),
+ (6,"He was never seen again.","He was never seen again.",0.6),
+ (7,"Nine years later, an eight-year-old boy is building a campfire by the Columbia River...","Nine years later, an 8-year-old boy is building a campfire by the Columbia River...",0.3),
+ (7,"and digs up five thousand eight hundred dollars in rotting twenty-dollar bills.","and digs up $5,800 in rotting $20 bills.",0.35),
+ (7,"The serial numbers match.","The serial numbers match.",0.5),
+ (8,"And here's the part I love. His name wasn't even D.B.","And here's the part I love: his name wasn't even D.B.",0.3),
+ (8,"He called himself Dan Cooper. A reporter got it wrong... and the mistake became a legend.","He called himself Dan Cooper. A reporter got it wrong... and the mistake became a legend.",0.45),
+ (9,"In twenty sixteen, the FBI gave up. It's the only unsolved plane hijacking in American history.","In 2016, the FBI gave up. It is the only unsolved plane hijacking in American history.",0.45),
+ (10,"So tell me... did he die in those woods?","So tell me... did he die in those woods?",0.4),
+ (10,"Or did he get away with it?","Or did he get away with it?",1.5),
+]

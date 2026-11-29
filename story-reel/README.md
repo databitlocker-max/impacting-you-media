@@ -25,3 +25,6 @@ python3 audio.py                # needs voice_clean.wav
 
 Needs ffmpeg, Pillow, numpy, soundfile, faster-whisper, and the Poppins, LM Mono and DejaVu fonts.
 Each case's scene visuals in `render.py` are written for that story: keep the design system, change the scenes.
+
+## Case #2 — D.B. Cooper (examples/case02_db_cooper)
+Cloned-voice build (see `voice-clone/`). Polish lessons: every scene needs a detailed prop (no placeholder shapes); show on screen any action the narration promises; no dip-to-black between cuts (punch-in instead); rain only in storm scenes, background ducked under the voice. Scripts use absolute paths from the build machine — adjust BASE/paths before reuse.
