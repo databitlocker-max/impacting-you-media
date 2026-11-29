@@ -6,12 +6,27 @@ from faster_whisper import WhisperModel
 
 SR = 48000; FPS = 30; LEAD = 0.12
 def load(i):
-    a, sr = sf.read(f"/home/claude/clone/out/s{i:02d}.wav", dtype="float32")
+    a, sr = sf.read(f"{__import__('os').environ.get('SRC', '/home/claude/clone/out')}/s{i:02d}.wav", dtype="float32")
     if a.ndim > 1: a = a.mean(1)
     a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a).astype(np.float32)
     e = np.abs(a); idx = np.where(e > e.max() * 0.03)[0]
     s0 = max(0, idx[0] - int(0.03 * SR)); s1 = min(len(a), idx[-1] + int(0.08 * SR))
-    return a[s0:s1]
+    a = a[s0:s1]
+    # tighten long internal pauses (>0.4 s) to 0.3 s, with short crossfades
+    hop = int(0.01*SR); r = np.sqrt(np.convolve(a**2, np.ones(hop*3)/(hop*3), mode="same"))
+    quiet = r < max(r.max()*0.04, 1e-4); out = []; i = 0; n = len(a)
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]: j += 1
+            if (j - i) > 0.4*SR:
+                keep = int(0.15*SR); out.append(a[i:i+keep]); out.append(a[j-keep:j]); i = j; continue
+            out.append(a[i:j]); i = j
+        else:
+            j = i
+            while j < n and not quiet[j]: j += 1
+            out.append(a[i:j]); i = j
+    return np.concatenate(out)
 
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower().replace("-", " ")).split()
@@ -45,7 +60,7 @@ for sc in scenes:
         sents.append([cap, round(t, 3), round(t + d, 3)])
         words.append(None)
         parts.append(a); t += d
-        parts.append(np.zeros(int(pause * SR), np.float32)); t += pause
+        pause = pause * float(__import__("os").environ.get("PSCALE", "1")); parts.append(np.zeros(int(pause * SR), np.float32)); t += pause
     seg = np.concatenate(parts); voice.append(seg)
     nf = int(round(len(seg) / SR * FPS))
     if sc == scenes[-1]: nf += int(0.4 * FPS)
