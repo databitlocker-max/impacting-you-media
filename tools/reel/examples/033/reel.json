@@ -1,0 +1,22 @@
+{
+ "news_number": 33,
+ "sources": "Sources: Al Jazeera · Dawn · CNN · BBC",
+ "scenes": [
+  {"kind": "hook", "dur": 6.0, "big": "10", "chip": "Kunar · 28 Nov",
+   "text": "A blast beside a school in *Afghanistan* killed *10* *students.* *3* things to know.",
+   "preview": [0.3, 5.8]},
+  {"kind": "image", "dur": 7.0, "img": "class.webp", "pos": "50% 50%", "chip": "1 of 3 · What happened",
+   "text": "Explosives went off in a *house* *beside* a *middle* *school* in *Kunar* province on Saturday morning.",
+   "preview": [6.8]},
+  {"kind": "big", "dur": 7.0, "big": "90+", "chip": "2 of 3 · Who was hurt",
+   "text": "More than *90* people were *hurt.* Officials say the toll *could* *rise.*",
+   "preview": [6.8]},
+  {"kind": "image", "dur": 7.0, "img": "valley.webp", "pos": "50% 55%", "chip": "3 of 3 · What's next",
+   "text": "Officials say *mining* *explosives* were stored there. An *inquiry* is now under way.",
+   "preview": [6.8]},
+  {"kind": "image", "dur": 6.0, "img": "hospital.webp", "pos": "45% 50%", "chip": "Why it matters",
+   "text": "*Explosives* near *schools* put *children* at *risk.* Safe storage rules can *save* *lives.*",
+   "preview": [5.8]},
+  {"kind": "end", "dur": 4.5, "text": "*Send* this to someone who cares about *school* *safety.*"}
+ ]
+}

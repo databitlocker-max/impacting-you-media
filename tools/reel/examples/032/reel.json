@@ -1,0 +1,61 @@
+{
+ "news_number": 32,
+ "sources": "Sources: AP \u00b7 Reuters \u00b7 CBS News \u00b7 Ukrinform",
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 6.0,
+   "big": "1K+",
+   "chip": "Moscow \u00b7 28 Nov",
+   "text": "Russia says it shot down *1,246* *Ukrainian* *drones* in *one* *night.* *3* things to know.",
+   "preview": [
+    0.3,
+    1.8,
+    5.8
+   ]
+  },
+  {
+   "kind": "image",
+   "dur": 7.0,
+   "img": "sky.webp",
+   "pos": "50% 50%",
+   "chip": "1 of 3 \u00b7 What happened",
+   "text": "The number comes from Russia's *defence* *ministry.* Over *400* drones flew toward *Moscow.*",
+   "preview": [
+    6.8
+   ]
+  },
+  {
+   "kind": "big",
+   "dur": 7.0,
+   "big": "7",
+   "chip": "2 of 3 \u00b7 Inside Ukraine",
+   "text": "The same day, a *Russian* *strike* killed *7* people at a business in *Nizhyn,* Ukraine.",
+   "preview": [
+    0.35,
+    6.8
+   ]
+  },
+  {
+   "kind": "image",
+   "dur": 7.0,
+   "img": "grid.webp",
+   "pos": "50% 50%",
+   "chip": "3 of 3 \u00b7 What's next",
+   "text": "Russia also hit *power* sites. Kyiv's mayor warns of *power* and *water* *cuts* in parts of the city."
+  },
+  {
+   "kind": "image",
+   "dur": 6.0,
+   "img": "refinery.webp",
+   "pos": "50% 45%",
+   "chip": "Why it matters",
+   "text": "The air war is *growing* on *both* *sides.* It hits *homes,* *power* and *fuel* far from the front."
+  },
+  {
+   "kind": "end",
+   "dur": 4.5,
+   "text": "*Send* this to someone who follows the *Ukraine* *war.*"
+  }
+ ]
+}

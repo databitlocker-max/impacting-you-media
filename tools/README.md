@@ -1,17 +1,18 @@
 # Impacting You: production tools
 
-## Daily format rule (from #030, 28 Nov 2026)
-- Two news items a day: **one image post + one Reel**.
-- **Even news number → Reel. Odd news number → image post.** (#030 Reel, #031 image, #032 Reel, ...)
-- Posting times, captions, Buffer flow and logging are the same for both formats.
+## Daily format rule (from 30 Nov 2026, owner decision 29 Nov)
+- Two news items a day, and **both are Reels** (#032 and #033 were the first all-Reel day).
+- No static image posts unless the owner asks for one. The old "even = Reel, odd = image" rule is retired.
+- Posting slots: first Reel 12:00 PM ET = 10:30 PM IST; second Reel 6:00 PM ET = 4:30 AM IST (next day).
+- Buffer: Impacting You Facebook page only (`6b086ab28541f09ecbb2ce50`), `metadata.facebook = {type: "reel"}`, video asset from the raw.githubusercontent.com URL with `thumbnailOffset: 4000`.
 
-## Image post (locked design v1.4)
+## Image post (retired, only if the owner asks)
 `python3 tools/post/render_post.py story.json out.png --hero banner.webp`
-Uses `tools/post/assets/locked.css` and `tools/post/assets/logo.jpg` (the official logo, cut from a published post). If the project's newer `locked.css` / `logo.b64.txt` can be read, copy them over these first. All checks must PASS.
+Uses `tools/post/assets/locked.css` and `tools/post/assets/logo.jpg`. All checks must PASS.
 
 ## Reel (format of reel #028)
 1080×1920, 30 fps, about 35–40 s. Scenes:
-1. **hook**: big yellow stat (1–3 chars), chip "Place · DD Mon", headline + "3 things to know."
+1. **hook**: big yellow stat (1–3 chars so it fits, e.g. `10`, `90+`, `1K+`; give the exact number in the text), chip "Place · DD Mon", headline + "3 things to know."
 2. **1 of 3 · What happened**: photo scene
 3. **2 of 3 · ...**: photo scene or a **big** number scene
 4. **3 of 3 · ...**: photo scene or a big number scene
@@ -30,4 +31,4 @@ Then look at `out/final_check.png` (6 frames from the final MP4). The script run
 ## Music: one suspense theme for every Reel
 `tools/reel/music/impacting_you_suspense_theme.wav` (64 s, 60 bpm, E minor). It has a low E/B drone, a heartbeat pulse, clock ticks, a soft E–F#–G#–B ostinato and gentle risers. It was modelled on reel #028's suspense bed. `make_audio.py` lays the word ticks and scene whooshes over it and fades the music out on the end card. Always use this file. Don't regenerate or swap it, so every Reel sounds the same. (`make_theme.py` can rebuild it exactly if the file is lost.)
 
-Example: `tools/reel/examples/030/` (reel.json + scene images).
+Examples: `tools/reel/examples/030/`, `032/` (Ukraine drones, `1K+` hook) and `033/` (Afghan school blast), each with reel.json + scene images.
