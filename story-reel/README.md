@@ -30,7 +30,7 @@ Each case's scene visuals in `render.py` are written for that story: keep the de
 Built from the owner's own recording: cut.py splits the take into script lines at the quietest point between words; build.py tightens pauses over 0.4 s and assembles the timeline. Minor slips are fixed by trimming the owner's own audio (never synthetic voice). Polish lessons: every scene needs a detailed prop (no placeholder shapes); show on screen any action the narration promises; no dip-to-black between cuts (punch-in instead); rain only in storm scenes, background ducked under the voice. Scripts use absolute paths from the build machine — adjust BASE/paths before reuse.
 
 ## Thumbnail (every reel, from 1 Dec 2026)
-Each reel gets a suspense thumbnail that is baked into its first 0.8 s (Facebook takes the cover from the opening frame; Buffer can't attach a cover image to a Facebook Reel).
+Each reel gets a suspense thumbnail that is baked into its first 3 frames (0.1 s) (Facebook takes the cover from the opening frame; Buffer can't attach a cover image to a Facebook Reel).
 1. Background: Hugging Face Z-Image Turbo, `864x1536 ( 9:16 )`, a cinematic dark film-noir scene of the case's key object or place (no faces, no text, no logos, no real victims or suspects).
 2. `python3 make_thumb.py spec.json bg.webp impacting_you_caseNN_thumb.jpg` — kicker "IMPACTING YOU · CASE #N", white + red two-line title, red stamp on a dark plate, typewriter hook. Every claim on it must match the sourced script. Examples: `examples/thumbnails.json`.
 3. `./bake_thumb.sh reel.mp4 impacting_you_caseNN_thumb.jpg impacting_you_caseNN.mp4` (same length, audio untouched).
