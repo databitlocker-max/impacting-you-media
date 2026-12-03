@@ -33,5 +33,6 @@ Built from the owner's own recording: cut.py splits the take into script lines a
 Each reel gets a suspense thumbnail that is baked into its first 3 frames (0.1 s) (Facebook takes the cover from the opening frame; Buffer can't attach a cover image to a Facebook Reel).
 1. Background: Hugging Face Z-Image Turbo, `864x1536 ( 9:16 )`, a cinematic dark film-noir scene of the case's key object or place (no faces, no text, no logos, no real victims or suspects).
 2. `python3 make_thumb.py spec.json bg.webp impacting_you_caseNN_thumb.jpg` — kicker "IMPACTING YOU · CASE #N", white + red two-line title, red stamp on a dark plate, typewriter hook. Every claim on it must match the sourced script. Examples: `examples/thumbnails.json`.
-3. `./bake_thumb.sh reel.mp4 impacting_you_caseNN_thumb.jpg impacting_you_caseNN.mp4` (same length, audio untouched).
+3. `./bake_thumb.sh reel.mp4 impacting_you_caseNN_thumb.jpg impacting_you_caseNN.mp4` — fits the reel into the Facebook safe frame (82%, centred at x 97, y 176 so the top label clears the status bar and captions clear Facebook's text and buttons), then shows the thumbnail full-screen for 3 frames. Same length, audio untouched.
+   Thumbnail text stays inside x 70–1010, y 350–1520 (the feed shows only the centre 4:5).
 4. Push both the MP4 and `posts/impacting_you_caseNN_thumb.jpg`; schedule with video `metadata.thumbnailOffset: 0`.
