@@ -1,0 +1,23 @@
+LX = [
+ (0, "Both engines just died... over New York City.", "Both engines just died... over New York City.", 0.3, 0.9, 0.38),
+ (0, "The pilot has about three and a half minutes to save one hundred fifty-five people.", "The pilot has about three and a half minutes to save 155 people.", 0.6, 0.8, 0.42),
+ (1, "January fifteenth, two thousand nine. US Airways Flight fifteen forty-nine takes off from LaGuardia.", "January 15, 2009. US Airways Flight 1549 takes off from LaGuardia.", 0.5, 0.55, 0.5),
+ (2, "At about twenty-eight hundred feet, Captain Sully Sullenberger sees them.", "At about 2,800 feet, Captain Sully Sullenberger sees them.", 0.3, 0.7, 0.42),
+ (2, "Birds. Canada geese. Right into both engines.", "Birds. Canada geese. Right into both engines.", 0.6, 0.95, 0.35),
+ (3, "The engines go quiet.", "The engines go quiet.", 0.4, 0.8, 0.38),
+ (3, "He takes the controls: My aircraft.", "He takes the controls: \"My aircraft.\"", 0.5, 0.75, 0.4),
+ (4, "Air traffic control offers him runways. LaGuardia. Teterboro.", "Air traffic control offers him runways. LaGuardia. Teterboro.", 0.3, 0.6, 0.45),
+ (4, "But he knows he can't make it.", "But he knows he can't make it.", 0.5, 0.8, 0.4),
+ (5, "We're gonna be in the Hudson.", "\"We're going to be in the Hudson.\"", 0.6, 0.9, 0.38),
+ (6, "Then, to the passengers: Brace for impact.", "Then, to the passengers: \"Brace for impact.\"", 0.6, 0.95, 0.35),
+ (7, "The river is forty-one degrees. The air is below freezing.", "The river is 41 degrees. The air is below freezing.", 0.5, 0.7, 0.45),
+ (8, "About three and a half minutes after the birds... he glides the plane onto the Hudson.", "About three and a half minutes after the birds... he glides the plane onto the Hudson.", 0.6, 0.85, 0.4),
+ (9, "Rescue boats race in. The first one arrives within about four minutes.", "Rescue boats race in. The first one arrives within about four minutes.", 0.3, 0.75, 0.42),
+ (9, "All one hundred fifty-five people survived.", "All 155 people survived.", 0.6, 0.9, 0.38),
+ (10, "And here's the part that gets me.", "And here's the part that gets me.", 0.3, 0.6, 0.45),
+ (10, "Investigators found he could have reached LaGuardia only if he'd turned back instantly... with no time to think.", "Investigators found he could have reached LaGuardia only if he'd turned back instantly... with no time to think.", 0.3, 0.65, 0.45),
+ (10, "He chose the river. Everyone lived.", "He chose the river. Everyone lived.", 0.6, 0.8, 0.4),
+ (11, "So tell me... would you have stayed calm in that seat?", "So tell me... would you have stayed calm in that seat?", 0.35, 0.7, 0.45),
+ (11, "Tell me in the comments.", "Tell me in the comments.", 1.5, 0.55, 0.5),
+]
+L = [(a, b, c, d) for a, b, c, d, e, f in LX]
