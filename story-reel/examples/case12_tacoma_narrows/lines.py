@@ -1,0 +1,26 @@
+# (scene, tts text, caption, pause after, exaggeration, cfg)
+LX = [
+ (0, "This bridge moved like a wave... and people drove across it just for the thrill.", "This bridge moved like a wave... and people drove across it just for the thrill.", 0.3, 0.7, 0.45),
+ (0, "Four months later, it tore itself apart.", "Four months later, it tore itself apart.", 0.35, 0.9, 0.4),
+ (0, "And the only one who died... wasn't a person.", "And the only one who died... wasn't a person.", 0.6, 0.8, 0.35),
+ (1, "July first, nineteen forty. Ten thousand people come to watch the new Tacoma Narrows Bridge open.", "July 1, 1940. 10,000 people come to watch the new Tacoma Narrows Bridge open.", 0.4, 0.55, 0.5),
+ (2, "But in the wind, the road rolled up and down... like the sea.", "But in the wind, the road rolled up and down... like the sea.", 0.3, 0.6, 0.45),
+ (2, "Workers sucked on lemons to fight seasickness. They called it... Galloping Gertie.", "Workers sucked on lemons to fight seasickness. They called it... Galloping Gertie.", 0.5, 0.7, 0.45),
+ (3, "A bank even put up a billboard: just as safe as the bridge.", "A bank even put up a billboard: \"just as safe as the bridge.\"", 0.6, 0.65, 0.45),
+ (4, "November seventh. The wind hits forty-two miles an hour.", "November 7. The wind hits 42 miles an hour.", 0.35, 0.7, 0.45),
+ (4, "And the bridge... starts to twist.", "And the bridge... starts to twist.", 0.6, 1.0, 0.35),
+ (5, "Newspaper editor Leonard Coatsworth is driving across. In the back seat... his daughter's dog, Tubby.", "Newspaper editor Leonard Coatsworth is driving across. In the back seat, his daughter's dog, Tubby.", 0.35, 0.6, 0.45),
+ (5, "The road tilts. His car slams into the curb.", "The road tilts. His car slams into the curb.", 0.5, 0.95, 0.4),
+ (6, "He crawls out... on his hands and knees, five hundred yards to the tower.", "He crawls out... on his hands and knees, 500 yards to the tower.", 0.4, 0.8, 0.4),
+ (6, "But Tubby is still in the car.", "But Tubby is still in the car.", 0.6, 0.85, 0.35),
+ (7, "A professor runs out to save him. Tubby is so terrified... he bites him.", "A professor runs out to save him. Tubby is so terrified... he bites him.", 0.6, 0.85, 0.4),
+ (8, "Eleven a.m. The road is tilting up to forty-five degrees.", "11 a.m. The road is tilting up to 45 degrees.", 0.4, 0.9, 0.4),
+ (8, "Then it breaks.", "Then... it breaks.", 0.5, 1.1, 0.3),
+ (9, "Gertie falls into the water... and Tubby goes with it.", "Gertie falls into the water... and Tubby goes with it.", 0.7, 0.8, 0.35),
+ (10, "And here's the part that gets me.", "And here's the part that gets me.", 0.3, 0.6, 0.45),
+ (10, "That bank? It rushed to take its billboard down the same day.", "That bank? It rushed to take its billboard down the same day.", 0.4, 0.7, 0.45),
+ (10, "And today, big bridges are tested in wind tunnels before they're built... because of Gertie.", "And today, big bridges are tested in wind tunnels before they're built... because of Gertie.", 0.6, 0.6, 0.45),
+ (11, "So tell me... would you have driven across Galloping Gertie?", "So tell me... would you have driven across Galloping Gertie?", 0.35, 0.7, 0.45),
+ (11, "Tell me in the comments.", "Tell me in the comments.", 1.5, 0.55, 0.5),
+]
+L = [(a, b, c, d) for a, b, c, d, e, f in LX]
