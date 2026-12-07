@@ -1,4 +1,4 @@
-"""Case #7 — Mount St. Helens. Scene renderer built on the Case #1 toolkit (helpers/assets from ty2/render.py)."""
+"""Case #10 — Mount St. Helens. Scene renderer built on the Case #1 toolkit (helpers/assets from ty2/render.py)."""
 import json, math, os, re, subprocess, sys
 import numpy as np
 _argv = sys.argv[:]; sys.argv = ["x", "none"]
@@ -80,7 +80,7 @@ def pin(d, p, label, right=True, col=RED):
 
 # ---------- Case #7 props ----------
 from PIL import ImageFont
-CLIP_NPR = R.make_clipping("NPR", "MAY 18, 2020", "'It Seemed Apocalyptic' 40 Years Ago When Mount St. Helens Erupted")
+CLIP_NPR = R.make_clipping("USGS FACT SHEET", "2000", "Mount St. Helens - From the 1980 Eruption to 2000")
 CLIP_CBS = R.make_clipping("CBS NEWS", "MAY 18", "May 18, 1980: Mount St. Helens volcano erupts")
 ST_STAYED = R.make_stamp("HE STAYED", 100)
 ST_57 = R.make_stamp("57 DIED", 100)
@@ -159,7 +159,7 @@ def chip(img):
     d.rounded_rectangle([50, 80, 590, 140], radius=30, fill=(0, 0, 0, 170), outline=(90, 84, 74), width=2)
     d.ellipse([72, 99, 94, 121], fill=RED)
     d.text((110, 110), "IMPACTING YOU", font=F(30, "p"), fill=AMBER, anchor="lm")
-    d.text((362, 110), "·  CASE #7", font=F(30, "t"), fill=PAPER, anchor="lm")
+    d.text((362, 110), "·  CASE #10", font=F(30, "t"), fill=PAPER, anchor="lm")
 def elev_now(i, t):
     if i < 5: return 9677
     if i == 5:
@@ -215,7 +215,7 @@ def frame(i, t, f):
             tb = wt("bulging")
             if tb is not None and t > tb:
                 q = ease((t - tb)/0.4); d.line([(120, 900), (230, 960)], fill=RED + (int(255*q),), width=6); d.polygon([(230, 960), (200, 930), (196, 968)], fill=RED + (int(255*q),))
-                label(d, (260, 860), "+5 FT A DAY", int(255*q), RED, 34)
+                label(d, (260, 860), "UP TO 5 FT A DAY", int(255*q), RED, 34)
         else:
             tq = wt("leave")
             if tq is not None and t > tq - 0.1:
@@ -223,14 +223,14 @@ def frame(i, t, f):
                 d.rounded_rectangle([170, 280 + bob, 910, 380 + bob], radius=50, fill=AMBER + (int(255*min(1, q2)),))
                 d.text((W/2 - 20, 330 + bob), "WOULD YOU LEAVE? COMMENT", font=F(int(44*max(0.1, q2)), "p"), fill=(0, 0, 0), anchor="mm")
                 if q2 > 0.5: d.polygon([(860, 318 + bob), (892, 318 + bob), (876, 344 + bob)], fill=(0, 0, 0))
-            d.text((W/2, 1850), "Sources: USGS, NOAA, NPR, CBS News, Longview Daily News via AccuWeather · Illustrations", font=F(22, "m"), fill=(150, 150, 150), anchor="mm")
+            d.text((W/2, 1850), "Sources: USGS, CBS News, HistoryLink · Illustrations", font=F(22, "m"), fill=(150, 150, 150), anchor="mm")
     elif i == 2:
         d = ImageDraw.Draw(img, "RGBA")
         d.rectangle([60, 420, W - 60, 1360], fill=(36, 40, 34)); cx, cy = W/2, 860
         q = ease((t - 0.1)/0.6)
         d.ellipse([cx - 360*q, cy - 360*q, cx + 360*q, cy + 360*q], fill=(200, 40, 40, 60), outline=RED, width=6)
         d.polygon([(cx - 40, cy - 30), (cx, cy - 90), (cx + 40, cy - 30)], fill=(220, 220, 228))
-        label(d, (cx, cy + 300), "RED ZONE", int(255*q), RED, 36)
+        label(d, (cx, cy + 300), "DANGER ZONE", int(255*q), RED, 36)
         for k in range(6):
             ang = k*1.05 + 0.4; r0 = 220; p = ease((t - 0.4 - k*0.1)/1.6)
             x = cx + math.cos(ang)*(r0 + 340*p); y = cy + math.sin(ang)*(r0 + 340*p)
@@ -245,9 +245,9 @@ def frame(i, t, f):
         q = ease((t - 0.05)/0.45); paste_rot(img, CARD_HARRY, W/2 + 900*(1 - q), 620, -2, 1.0)
         d = ImageDraw.Draw(img, "RGBA")
         if t > S[1][1] - 0.1:
-            typed(d, (W/2, 1050), "\"YOU COULDN'T PULL ME OUT", t - S[1][1] - 0.5, 26, F(46, "t"), PAPER, "mm", False)
-            typed(d, (W/2, 1120), "WITH A MULE TEAM.\"", t - S[1][1] - 1.4, 26, F(46, "t"), AMBER, "mm", False)
-            d.text((W/2, 1200), "— HARRY TRUMAN, TO THE LONGVIEW DAILY NEWS", font=F(24, "t"), fill=GREY, anchor="mm")
+            typed(d, (W/2, 1050), "\"THE MOUNTAIN WILL", t - S[1][1] - 0.5, 26, F(46, "t"), PAPER, "mm", False)
+            typed(d, (W/2, 1120), "NEVER HURT ME.\"", t - S[1][1] - 1.2, 26, F(46, "t"), AMBER, "mm", False)
+            d.text((W/2, 1200), "— HARRY TRUMAN, 1980 · VIA HISTORYLINK", font=F(24, "t"), fill=GREY, anchor="mm")
     elif i == 4:
         d = ImageDraw.Draw(img, "RGBA")
         typed(d, (W/2, 330), "SUNDAY · MAY 18 · 8:32 A.M.", t - 0.1, 22, F(46, "t"), AMBER, "mm")
