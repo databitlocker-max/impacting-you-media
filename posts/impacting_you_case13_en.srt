@@ -1,0 +1,87 @@
+1
+00:00:00,120 --> 00:00:07,017
+One night in 1983, a computer told a Soviet officer that America had just launched nuclear missiles.
+
+2
+00:00:07,317 --> 00:00:10,823
+He had minutes to decide… whether the world ends.
+
+3
+00:00:11,553 --> 00:00:16,097
+September 26. Just after midnight. A secret bunker south of Moscow.
+
+4
+00:00:16,397 --> 00:00:22,251
+Lieutenant Colonel Stanislav Petrov is on duty, watching the new satellite warning system.
+
+5
+00:00:22,887 --> 00:00:27,306
+Then the siren screams. The screen flashes one word, in red: LAUNCH.
+
+6
+00:00:27,920 --> 00:00:30,462
+One missile, coming from the United States.
+
+7
+00:00:30,762 --> 00:00:33,884
+Then another. And another. Five in total.
+
+8
+00:00:34,520 --> 00:00:39,210
+Just three weeks earlier, the Soviets had shot down a passenger jet. Both sides are on edge.
+
+9
+00:00:39,510 --> 00:00:44,019
+If he reports this attack, his bosses could fire back. Nuclear war.
+
+10
+00:00:44,653 --> 00:00:49,749
+But something feels wrong. Why would America start a war… with only five missiles?
+
+11
+00:00:50,049 --> 00:00:52,129
+And the ground radar shows nothing.
+
+12
+00:00:52,753 --> 00:00:55,309
+He makes the call… and reports a false alarm.
+
+13
+00:00:55,920 --> 00:00:56,619
+Then he waits.
+
+14
+00:00:57,019 --> 00:00:59,617
+If he is wrong, the missiles will hit any minute.
+
+15
+00:01:00,320 --> 00:01:01,344
+Nothing comes.
+
+16
+00:01:01,744 --> 00:01:06,343
+It was sunlight, reflecting off clouds. The satellites thought it was missiles.
+
+17
+00:01:07,053 --> 00:01:08,869
+And here's the part that gets me.
+
+18
+00:01:09,169 --> 00:01:12,357
+He got no medal. He was reprimanded… for his paperwork.
+
+19
+00:01:12,657 --> 00:01:15,351
+The world didn't hear his story for 15 years.
+
+20
+00:01:16,087 --> 00:01:18,406
+He said: "I had a funny feeling in my gut."
+
+21
+00:01:18,806 --> 00:01:21,147
+So tell me… would you have trusted the computer?
+
+22
+00:01:21,497 --> 00:01:22,542
+Tell me in the comments.
