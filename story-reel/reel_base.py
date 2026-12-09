@@ -94,14 +94,14 @@ def caption(img, i, t, y=1600):
     for gg in GROUPS[i]:
         if gg[0][1] - 0.05 <= t <= gg[-1][2] + 0.3: g = gg
     if g is None: return
-    f = F(88); sp = d.textlength(" ", font=f)*1.9
+    f = F(88); sp = d.textlength(" ", font=f)*2.1
     tw = sum(d.textlength(w, font=f) for w, _, _ in g) + sp*(len(g) - 1)
-    if tw > 1000: f = F(88*1000/tw); sp = d.textlength(" ", font=f)*1.9; tw = sum(d.textlength(w, font=f) for w, _, _ in g) + sp*(len(g) - 1)
+    if tw > 1000: f = F(88*1000/tw); sp = d.textlength(" ", font=f)*2.1; tw = sum(d.textlength(w, font=f) for w, _, _ in g) + sp*(len(g) - 1)
     x = W/2 - tw/2
     for w, a, b in g:
         on = t >= a - 0.03; col = (RED if REDW.search(w) else AMBER) if KEY.search(w) else WHITE
         if not on: col = (255, 255, 255, 90)
-        wl = d.textlength(w, font=f); sc = 1 + 0.1*max(0, 1 - (t - a)/0.14) if on and t - a < 0.14 else 1
+        wl = d.textlength(w, font=f); sc = 1 + 0.05*max(0, 1 - (t - a)/0.14) if on and t - a < 0.14 else 1
         d.text((x + wl/2, y), w, font=F(f.size*sc), fill=col, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0)); x += wl + sp
 def chip(img):
     d = ImageDraw.Draw(img, "RGBA")

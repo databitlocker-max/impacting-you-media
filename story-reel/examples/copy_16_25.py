@@ -1,0 +1,98 @@
+"""Post copy, YouTube SEO and thumbnail specs for Cases #16-25. Writes per-case files and appends youtube_copy.json."""
+import json, os
+AI = "🎙️ Narrated with an AI voice made from the host's own voice."
+D = {
+16: dict(dir="case16_jonbenet", video="impacting_you_case16.mp4", bg="basement",
+ title="JonBenét Ramsey: The Basement Door Police Didn't Open",
+ hook="Christmas night, 1996. A 6-year-old girl went to bed in Boulder, Colorado. By the next afternoon, the whole world knew her name. 🕯️",
+ body="At 5:52 a.m., her mother called 911. On the stairs was a 2½-page ransom note demanding $118,000, almost exactly her father's bonus that year. The house was never sealed off, and an officer reached the basement door but didn't open it. Around 1 p.m., her father searched the house himself and found her in the basement.\nFor years, suspicion fell on the family. In 2008, DNA pointed to an unknown man, and the district attorney cleared the family and apologized. That man has never been identified. Now, 30 years later, police are retesting the evidence.",
+ q="Do you think new DNA will finally solve the JonBenét Ramsey case? 👇",
+ src="CBS News, NBC News/AP (Jul 9, 2008), Boulder Police Department, The Denver Post, 9News.",
+ fbtags="#JonBenetRamsey #TrueCrime #ColdCase #Unsolved #Boulder #DNA #ImpactingYou", yttags="#shorts #truecrime #coldcase",
+ thumb={"t1": "THE DOOR HE", "t2": "DIDN'T OPEN", "stamp": "UNSOLVED", "hook": ["30 YEARS. UNKNOWN DNA.", "WHO IS HE?"], "rot": -8}),
+17: dict(dir="case17_amy_bradley", video="impacting_you_case17.mp4", bg="balcony",
+ title="Amy Bradley Vanished From a Cruise Ship Balcony",
+ hook="5:30 a.m. A father saw his daughter asleep on their cruise ship balcony. Minutes later, she was gone, and she has never been found. 🚢",
+ body="March 24, 1998. Amy Bradley, 23, was on a family Caribbean cruise. Around 6 a.m. the balcony chair was empty. The family begged the crew to keep everyone on board, but the ship docked in Curaçao and passengers walked off.\nThen came the reported sightings: a tourist who saw a woman with Amy's tattoos on a beach, and a Navy sailor who said a woman told him her name was Amy. Years later, the family received a photo they believe may show her. The FBI is still searching, with a reward of up to $100,000. If she's alive, Amy is 52 today.",
+ q="What do you think happened to Amy Bradley? 👇",
+ src="FBI, WRIC (Mar 24, 2026), ABC News, CNN, People.",
+ fbtags="#AmyBradley #Missing #CruiseShip #TrueCrime #Unsolved #FBI #ImpactingYou", yttags="#shorts #missing #unsolved",
+ thumb={"t1": "SHE WAS ON THE", "t2": "BALCONY AT 5:30", "stamp": "VANISHED", "hook": ["THEN THE SHIP DOCKED...", "28 YEARS. NO ANSWERS."], "rot": -7}),
+18: dict(dir="case18_elizabeth_smart", video="impacting_you_case18.mp4", bg="window",
+ title="Elizabeth Smart Was Found Because of One Name",
+ hook="A 14-year-old girl was taken from her bedroom in the middle of the night. The only witness was her 9-year-old sister. 🌙",
+ body="June 5, 2002, Salt Lake City. Volunteers searched for months with no sign of Elizabeth Smart. Then, four months later, her sister remembered a name: Emmanuel, a drifter who had once worked at their house. The family released a sketch, and America's Most Wanted put his face on TV.\nOn March 12, 2003, in Sandy, Utah, two couples recognized him walking with two women and called police. One of them was Elizabeth, alive, nine months after she vanished. Her kidnapper was sentenced to life in prison, and she became a voice for missing children.",
+ q="Would you have recognized her? 👇",
+ src="Deseret News (Mar 13, 2003), FBI, NBC News, CNN, The Salt Lake Tribune.",
+ fbtags="#ElizabethSmart #TrueCrime #Missing #Utah #FoundAlive #TrueStory #ImpactingYou", yttags="#shorts #truecrime #truestory",
+ thumb={"t1": "HER SISTER SAW", "t2": "EVERYTHING", "stamp": "9 MONTHS LATER", "hook": ["ONE NAME CRACKED", "THE CASE."], "rot": -7}),
+19: dict(dir="case19_black_dahlia", video="impacting_you_case19.mp4", bg="lot",
+ title="The Black Dahlia: Her Killer Mailed Her Belongings",
+ hook="In 1947, a young woman was murdered in Los Angeles. Then someone mailed her belongings to the newspapers. Her killer was never caught. 🥀",
+ body="On January 15, 1947, a mother walking with her child found Elizabeth Short, 22, in an empty lot. The newspapers called her the Black Dahlia.\nNine days later, an envelope arrived for the papers with her birth certificate and address book, and a message made of cut-out letters. Dozens of people confessed, then hundreds over the years. A grand jury charged no one, and one retired detective even claimed his own father did it. Almost 80 years later, the killer has never been identified.",
+ q="Who do you think killed the Black Dahlia? 👇",
+ src="LAist (Jan 13, 2017), FBI Vault, LAPD, Los Angeles Times, History.com.",
+ fbtags="#BlackDahlia #ElizabethShort #TrueCrime #Unsolved #LosAngeles #ColdCase #ImpactingYou", yttags="#shorts #truecrime #unsolved",
+ thumb={"t1": "THE KILLER MAILED", "t2": "HER BELONGINGS", "stamp": "NEVER CAUGHT", "hook": ["LOS ANGELES, 1947.", "WHO WAS HE?"], "rot": -8}),
+20: dict(dir="case20_madoff", video="impacting_you_case20.mp4", bg="cash",
+ title="Bernie Madoff: The Government Was Warned 6 Times",
+ hook="December 10, 2008. One of the most trusted men on Wall Street told his sons a secret. The next day, the FBI arrested him. 💸",
+ body="For decades, people trusted Bernie Madoff with their life savings. It was all one giant Ponzi scheme: new investors' money paid the old ones. On paper, clients had $65 billion. In real money, about $17.5 billion was lost, by more than 40,000 victims in 127 countries.\nHarry Markopolos warned the SEC starting in 2000. He said it took him about five minutes to suspect fraud. The SEC was warned at least six times and never caught him. Madoff was sentenced to 150 years and died in prison.",
+ q="If an investment looked too good to be true, would you ask questions? 👇",
+ src="NPR (Jun 29, 2009), SEC Office of Inspector General report (2009), U.S. Department of Justice, CBS News, Britannica.",
+ fbtags="#BernieMadoff #PonziScheme #WallStreet #Fraud #TrueCrime #Money #ImpactingYou", yttags="#shorts #truecrime #fraud",
+ thumb={"t1": "THEY WERE WARNED", "t2": "6 TIMES", "stamp": "IGNORED", "hook": ["$65 BILLION ON PAPER.", "NOBODY STOPPED HIM?"], "rot": -8}),
+21: dict(dir="case21_challenger", video="impacting_you_case21.mp4", bg="pad",
+ title="Challenger: Engineers Begged Them Not to Launch",
+ hook="The night before the launch, engineers begged NASA's contractor to stop it. The next morning, they watched it happen. 🚀",
+ body="January 1986. Florida was freezing, and space shuttle Challenger was set to launch with seven crew, including teacher Christa McAuliffe. Morton Thiokol engineers feared the rubber O-rings sealing the rocket boosters could fail in the cold. On a late-night call, they said: don't launch below 53 degrees.\nThen management went off the line. One executive was told to \"take off his engineering hat and put on his management hat.\" The company reversed itself. On January 28, at 36 degrees, Challenger broke apart 73 seconds after liftoff. Engineer Bob Ebeling had told his wife it was going to blow up. He blamed himself for 30 years.",
+ q="Would you have spoken up? 👇",
+ src="Rogers Commission Report (1986), NASA, NPR (Jan 28, 2016), The New York Times, Smithsonian.",
+ fbtags="#Challenger #NASA #Space #History #Engineering #TrueStory #ImpactingYou", yttags="#shorts #history #nasa",
+ thumb={"t1": "THEY KNEW", "t2": "THE NIGHT BEFORE", "stamp": "LAUNCH APPROVED", "hook": ["ENGINEERS BEGGED:", "\"DON'T LAUNCH.\""], "rot": -7}),
+22: dict(dir="case22_lindbergh", video="impacting_you_case22.mp4", bg="ladder",
+ title="The Lindbergh Kidnapping: How a Ladder Solved It",
+ hook="The most famous pilot in the world came home to an empty crib and a ladder under the window. 🪜",
+ body="March 1, 1932, New Jersey. Charles Lindbergh's 20-month-old son was taken from the nursery. A ransom note asked for $50,000. A month later, at a Bronx cemetery, the ransom was paid in gold certificates with every serial number recorded. The boy never came home.\nTwo and a half years later, a Manhattan gas station worker wrote a customer's license plate on a gold certificate. Police found more than $13,000 of the ransom in his garage, and a wood expert matched the ladder to a board missing from his attic. Bruno Richard Hauptmann was convicted and executed, insisting he was innocent. The case is why kidnapping became a federal crime.",
+ q="Do you think they got the right man? 👇",
+ src="FBI History, The New York Times (Mar 2, 1932), New Jersey State Police Museum, Britannica.",
+ fbtags="#Lindbergh #TrueCrime #History #Kidnapping #1930s #TrueStory #ImpactingYou", yttags="#shorts #truecrime #history",
+ thumb={"t1": "A LADDER.", "t2": "AN EMPTY CRIB.", "stamp": "$50,000", "hook": ["1932. THE CRIME THAT", "CHANGED U.S. LAW."], "rot": -8}),
+23: dict(dir="case23_titanic_key", video="impacting_you_case23.mp4", bg="iceberg",
+ title="The Missing Key That May Have Sunk the Titanic",
+ hook="The night the Titanic sank, the lookouts had no binoculars. And the reason may be one forgotten key. 🔑",
+ body="Days before Titanic sailed in April 1912, Second Officer David Blair was taken off the ship. He left with a key in his pocket that may have opened the locker holding the crow's nest binoculars.\nApril 14, 11:40 p.m. A calm, moonless night. Lookout Fred Fleet saw a black mass: \"Iceberg, right ahead!\" It was too late. By 2:20 a.m., Titanic was gone and more than 1,500 people died. Asked later how much sooner binoculars could have helped, Fleet said: \"Enough to get out of the way.\" Many historians doubt they would have saved her, but in 2007 that key sold for £90,000.",
+ q="Could one key have changed history? 👇",
+ src="The Telegraph (Aug 29, 2007), BBC, U.S. Senate and British Wreck Commissioner's inquiries, Encyclopedia Titanica.",
+ fbtags="#Titanic #History #Mystery #1912 #Iceberg #TrueStory #ImpactingYou", yttags="#shorts #titanic #history",
+ thumb={"t1": "ONE MISSING KEY", "t2": "SANK TITANIC?", "stamp": "NO BINOCULARS", "hook": ["THE LOOKOUTS", "COULDN'T SEE IT."], "rot": -7}),
+24: dict(dir="case24_apollo13", video="impacting_you_case24.mp4", bg="space",
+ title="Apollo 13: 200,000 Miles From Home and Running Out of Air",
+ hook="200,000 miles from home, their spacecraft exploded, and they were running out of air. 🌍",
+ body="April 1970. Apollo 13 was headed to the Moon with Jim Lovell, Jack Swigert and Fred Haise. 56 hours in: a bang, alarms. \"Okay, Houston, we've had a problem here.\" An oxygen tank had blown and the landing was gone. Now it was about getting home alive.\nThey used the lunar module Aquarius as a lifeboat. The cabin dropped to 38 degrees and carbon dioxide built up: the spare filters were square, the slots were round. Engineers in Houston designed a fix from plastic bags, cardboard and tape, called \"the mailbox,\" and it worked. On April 17, all three splashed down safely. The cause: a small switch that couldn't handle the voltage it was given.",
+ q="Could you stay calm 200,000 miles from home? 👇",
+ src="NASA, UPI (Apr 17, 1970), Apollo 13 Review Board report, Smithsonian National Air and Space Museum.",
+ fbtags="#Apollo13 #NASA #Space #History #Houston #TrueStory #ImpactingYou", yttags="#shorts #space #nasa",
+ thumb={"t1": "200,000 MILES", "t2": "FROM HOME", "stamp": "OUT OF AIR", "hook": ["THEN NASA BUILT A FIX", "FROM TAPE & BAGS."], "rot": -7}),
+25: dict(dir="case25_hantavirus", video="impacting_you_case25.mp4", bg="mouse",
+ title="The 1993 Outbreak Doctors Couldn't Explain (Hantavirus)",
+ hook="In 1993, healthy young people in the American Southwest started dying within days, and doctors had no idea why. 🦠",
+ body="May 1993. A 19-year-old marathon runner was rushed to a New Mexico hospital, fighting for breath, on his way to his fiancée's funeral. She had died days earlier with the same symptoms. Investigators quickly found five young, healthy people who had died the same way, and by June 7 there were 24 cases, half of them fatal.\nIn less than three weeks, the CDC found a brand-new virus carried by the deer mouse; a wet winter had brought about ten times more mice. Navajo healers' traditions had already linked this illness to mice. It was named Sin Nombre, \"the virus with no name.\" About 1 in 3 people who get it die, so never sweep up mouse droppings: spray them with bleach first.",
+ q="Did you know a mouse could do this? 👇",
+ src="CDC, NIH, New Mexico Department of Health, Smithsonian Magazine, Healio (May 4, 2026).",
+ fbtags="#Hantavirus #CDC #Outbreak #Health #FourCorners #History #ImpactingYou", yttags="#shorts #history #health",
+ thumb={"t1": "THE KILLER WAS", "t2": "IN THEIR HOMES", "stamp": "1 IN 3 DIE", "hook": ["1993. DOCTORS", "HAD NO IDEA WHY."], "rot": -8}),
+}
+if __name__ == "__main__":
+    here = os.path.dirname(os.path.abspath(__file__)); yc = json.load(open(os.path.join(here, "..", "youtube_copy.json")))
+    yc = [e for e in yc if e["case"] < 16]
+    for n, c in D.items():
+        fb = f"{c['hook']}\n{c['body']}\n\n{c['q']}\n\nSources: {c['src']}\n\n{AI}\n\n{c['fbtags']}"
+        yt = (f"{c['hook']}\n\n{c['body']}\n\n{c['q']}\n\nCase #{n} of Impacting You: true stories that still impact your life. New case every day. "
+              f"Subscribe so you don't miss the next one.\n\nSources: {c['src']}\n\nNarrated with an AI voice made from the host's own voice. Illustrations are AI-assisted recreations.\n\n{c['yttags']}")
+        open(os.path.join(here, c["dir"], f"case{n}_post_copy.txt"), "w").write(f"IMPACTING YOU · CASE #{n}\n\nFACEBOOK CAPTION\n{fb}\n\nYOUTUBE TITLE\n{c['title']}\n\nYOUTUBE DESCRIPTION\n{yt}\n")
+        json.dump(dict(case=n, **c["thumb"]), open(os.path.join(here, c["dir"], "thumb_spec.json"), "w"), ensure_ascii=False)
+        yc.append(dict(case=n, video=c["video"], title=c["title"], description=yt, isAiGenerated=True, facebook=fb))
+        assert len(c["title"]) <= 100 and len(yt) < 5000, n
+    json.dump(yc, open(os.path.join(here, "..", "youtube_copy.json"), "w"), ensure_ascii=False, indent=1)
+    print("ok", len(yc))
