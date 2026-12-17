@@ -127,7 +127,7 @@ def frame(i, t, f):
     img = img.transform((W, H), Image.EXTENT, ((W - cw)/2, (H - ch)/2, (W + cw)/2, (H + ch)/2), Image.BICUBIC)
     img = R.finish(img, f).convert("RGBA"); chip(img); _COUNTER(img, i, t); caption(img, i, t)
     img = img.convert("RGB")
-    if i == ORDER[-1] and t > dur - 0.6:
+    if i == ORDER[-1] and t > dur - 0.6 and not os.environ.get("NO_LOOP"):
         if LOOP0 is None: LOOP0 = frame(ORDER[0], 0.0, 0)
         img = Image.blend(img, LOOP0, ease((t - (dur - 0.6))/0.6))
     return img
