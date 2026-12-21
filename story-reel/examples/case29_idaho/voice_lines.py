@@ -1,0 +1,28 @@
+# Case #29 — The University of Idaho murders (Moscow, Idaho, Nov 13 2022): how one white car led to a name.
+# (scene, spoken text for TTS, caption text, pause after, exaggeration, cfg)
+# Sources: CBS News timeline (upd. Jul 25 2025), AP via KSL (Jan 6 2023), NPR (Jan 5 2023), Yahoo News (Jul 23 2025),
+#          OtakuKart / The Week (Dec 2026) for the Prime Video series. Non-graphic: no method, no scene detail.
+LX = [
+ (0,"November thirteenth, twenty twenty-two. Four college students are killed inside a rented house in Moscow, Idaho.","Nov. 13, 2022. Four college students are killed inside a rented house in Moscow, Idaho.",0.35,0.6,0.45),
+ (0,"No name. No suspect. Just one question: how do you catch someone who leaves almost nothing behind?","No name. No suspect. Just one question: how do you catch someone who leaves almost nothing behind?",0.6,0.65,0.42),
+ (1,"Madison, Kaylee, Zana and Ethan. Students at the University of Idaho, twenty and twenty-one years old.","Madison, Kaylee, Xana and Ethan. Students at the University of Idaho, 20 and 21 years old.",0.5,0.55,0.45),
+ (2,"Three days later, the police chief admits it: we do not have a suspect. And for weeks, that doesn't change.","Three days later, the police chief admits it: \"We do not have a suspect.\" And for weeks, that doesn't change.",0.5,0.6,0.42),
+ (3,"So detectives go back to the one thing they do have. Neighborhood cameras.","So detectives go back to the one thing they do have. Neighborhood cameras.",0.3,0.6,0.42),
+ (3,"Around three thirty that morning, a white car drives past the house. Then again. And again. Around four twenty, it speeds away.","Around 3:30 that morning, a white car drives past the house. Then again. And again. Around 4:20, it speeds away.",0.5,0.65,0.42),
+ (4,"The FBI identifies it as a white Hyundai Elantra. But a car isn't a name. Investigators end up sifting through about twenty thousand possible cars.","The FBI identifies it as a white Hyundai Elantra. But a car isn't a name. Investigators end up sifting through about 20,000 possible cars.",0.5,0.6,0.42),
+ (5,"That's when an officer at Washington State University, just across the state line, checks the cars on campus.","That's when an officer at Washington State University, just across the state line, checks the cars on campus.",0.3,0.6,0.42),
+ (5,"One white Elantra belongs to a student who lives nearby. Bryan Coe-berger. Twenty-eight years old.","One white Elantra belongs to a student who lives nearby. Bryan Kohberger. 28 years old.",0.5,0.65,0.42),
+ (6,"Now they have a name. So they pull his phone records. And on the night of the killings, his phone goes dark for about two hours.","Now they have a name. So they pull his phone records. And on the night of the killings, his phone goes dark for about two hours.",0.35,0.65,0.42),
+ (6,"Investigators say that looks like an effort to hide where he was. And before that night, his phone had pinged near the house at least twelve times.","Investigators say that looks like an effort to hide where he was. And before that night, his phone had pinged near the house at least 12 times.",0.5,0.65,0.42),
+ (7,"But a car and a phone don't prove who was inside that house. For that, they need one more thing.","But a car and a phone don't prove who was inside that house. For that, they need one more thing.",0.35,0.65,0.42),
+ (7,"At the scene, police had found a leather knife sheath. On its button snap: a single trace of male DNA.","At the scene, police had found a leather knife sheath. On its button snap: a single trace of male DNA.",0.5,0.65,0.42),
+ (8,"By now, he has driven home to Pennsylvania. So police there quietly collect the trash from his family's home.","By now, he has driven home to Pennsylvania. So police there quietly collect the trash from his family's home.",0.35,0.6,0.42),
+ (8,"The lab finds DNA from the father of whoever left that trace on the sheath.","The lab finds DNA from the father of whoever left that trace on the sheath.",0.5,0.65,0.42),
+ (9,"Three days later, on December thirtieth, Bryan Coe-berger is arrested in Pennsylvania.","Three days later, on Dec. 30, Bryan Kohberger is arrested in Pennsylvania.",0.6,0.65,0.42),
+ (10,"In July twenty twenty-five, he pleads guilty to all four murders, to avoid the death penalty. He is sentenced to four life terms, without parole.","In July 2025, he pleads guilty to all four murders, to avoid the death penalty. He is sentenced to four life terms, without parole.",0.5,0.6,0.45),
+ (11,"So police got their answer to how. But at sentencing, when he's given the chance to explain why... he says only that he respectfully declines.","So police got their answer to how. But at sentencing, when he's given the chance to explain why... he says only that he respectfully declines.",0.6,0.6,0.42),
+ (12,"Now, for the first time, the detectives who caught him can speak. A new series, One Night in Idaho: Catching a Killer, arrives on Prime Video on December twenty-eighth.","Now, for the first time, the detectives who caught him can speak. A new series, One Night in Idaho: Catching a Killer, arrives on Prime Video on Dec. 28.",0.5,0.6,0.45),
+ (13,"Four families got a conviction. They never got a reason. Why do you think he did it? Tell me in the comments.","Four families got a conviction. They never got a reason. Why do you think he did it? Tell me in the comments.",0.5,0.6,0.45),
+ (14,"For more such researched videos, follow and subscribe to Impacting You.","For more such researched videos, follow and subscribe to Impacting You.",0.6,0.55,0.45),
+]
+L = [(a, c, d) for a, b, c, d, e, f in LX]
