@@ -7,3 +7,8 @@
 3. Owner's cloned voice for narration; fact-check every claim against primary/AP-level sources before voicing.
 4. One reel a day on Facebook and YouTube at 05:30 IST (7 PM ET). Never post without the owner's OK.
 5. Thumbnail baked into the first 3 frames; safe-frame layout (bake_thumb.sh); SEO title + description.
+6. **Connected storytelling (owner, Dec 21 2026, after Case #28 Sodder children — approved and locked as the model):**
+   tell ONE flowing story, not a list of events. Every beat must link to the next with cause and effect
+   ("So...", "That's when...", "Which is strange, because...", "But here's the problem...") so the viewer can
+   follow the case and build the picture in their head. Set up who/where/why first, keep one thread (the central
+   question) running through, and pay each clue off against that question before moving on. Fewer facts, better joined.
