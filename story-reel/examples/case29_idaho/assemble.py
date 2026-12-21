@@ -29,6 +29,7 @@ for sc in range(14):
         for w,(b,e) in zip(cw,tm): wl.append([w,round(t+b,3),round(t+e,3)])
         wl.append(None); sents.append([cap,round(t+a0,3),round(t+a1,3)])
         chunk.append(y); t+=len(y)/SR
+        if sc==13 and i==len(LX)-2: pause=0.1  # owner rule 7: end card follows the last line with no pause
         chunk.append(np.zeros(int(pause*SR),np.float32)); t+=pause
     if sc==13: t+=0.6; chunk.append(np.zeros(int(0.6*SR),np.float32))
     nf=int(round(t*FPS)); dur=nf/FPS; seg=np.concatenate(chunk)

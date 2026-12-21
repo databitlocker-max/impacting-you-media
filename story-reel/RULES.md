@@ -12,3 +12,6 @@
    ("So...", "That's when...", "Which is strange, because...", "But here's the problem...") so the viewer can
    follow the case and build the picture in their head. Set up who/where/why first, keep one thread (the central
    question) running through, and pay each clue off against that question before moving on. Fewer facts, better joined.
+7. **End card with no pause (owner, Dec 21 2026, after Case #29 Idaho):** the follow/subscribe end card must come
+   straight after the closing question, with no gap, because people skip during a pause. assemble.py keeps only
+   0.1 s after the last spoken line, and `finalize.sh` joins the end card with its voice starting at 0 s.
